@@ -1,5 +1,5 @@
 import {readFileSync} from 'node:fs';
-const catalog = JSON.parse(readFileSync(new URL('../.agents/skills/dpdp-gap-assessment/references/controls.json',import.meta.url),'utf8'));
+const catalog = JSON.parse(readFileSync(new URL('../public/core/catalog.json',import.meta.url),'utf8'));
 export const controls = catalog.controls;
 export const version = catalog.version;
 const statuses = new Set(['supported','partial','gap','unknown','needs_review']);
