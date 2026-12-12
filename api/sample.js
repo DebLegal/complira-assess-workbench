@@ -1,0 +1,1 @@
+import {sampleCapture} from '../server/sample.mjs';export default function handler(req,res){res.setHeader('Cache-Control','no-store');if(req.method!=='GET')return res.status(405).json({error:'GET required'});return res.status(200).json(sampleCapture());}

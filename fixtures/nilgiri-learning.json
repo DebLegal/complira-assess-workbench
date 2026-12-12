@@ -1,0 +1,243 @@
+{
+  "organization": "nilgiri-learning",
+  "synthetic": true,
+  "mode": "business",
+  "asOf": "2026-12-12",
+  "scope": {
+    "fiduciary": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies fiduciary=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "consent": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies consent=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "legacyConsent": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies legacyConsent=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "processorUse": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies processorUse=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "schedule3": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies schedule3=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "accuracyUse": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies accuracyUse=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "childUse": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies childUse=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "guardianUse": {
+      "value": "unknown",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies guardianUse=unknown.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "transferUse": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies transferUse=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "sdf": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies sdf=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "id": "E-SCOPE",
+      "kind": "internal",
+      "locator": "Synthetic intake / scope interview",
+      "excerpt": "Edtech: simulated scope decisions, reviewed for scenario testing only.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-S01-internal",
+      "kind": "internal",
+      "locator": "Synthetic nilgiri-learning evidence pack / S01",
+      "excerpt": "Fictional edtech assesses own student account processing.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N01-web",
+      "kind": "web",
+      "locator": "https://nilgiri-learning.example/privacy#N01",
+      "excerpt": "Student signup has no visible notice in captured fixture.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-K01-internal",
+      "kind": "internal",
+      "locator": "Synthetic nilgiri-learning evidence pack / K01",
+      "excerpt": "Parent verification process confirmed absent in fictional internal design; exemption assessment recorded as none.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-K02-web",
+      "kind": "web",
+      "locator": "https://nilgiri-learning.example/privacy#K02",
+      "excerpt": "Analytics tag present on learner site; no evidence of targeting children, investigate.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-K02-internal",
+      "kind": "internal",
+      "locator": "Synthetic nilgiri-learning evidence pack / K02",
+      "excerpt": "Analytics tag present on learner site; no evidence of targeting children, investigate.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-V01-internal",
+      "kind": "internal",
+      "locator": "Synthetic nilgiri-learning evidence pack / V01",
+      "excerpt": "Video and analytics processor agreements incomplete.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-D01-internal",
+      "kind": "internal",
+      "locator": "Synthetic nilgiri-learning evidence pack / D01",
+      "excerpt": "Retention schedule missing recordings.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-R01-web",
+      "kind": "web",
+      "locator": "https://nilgiri-learning.example/privacy#R01",
+      "excerpt": "Fictional privacy officer contact published.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-B02-internal",
+      "kind": "internal",
+      "locator": "Synthetic nilgiri-learning evidence pack / B02",
+      "excerpt": "Incident plan lacks Board escalation.",
+      "capturedOn": "2026-12-12"
+    }
+  ],
+  "observations": [
+    {
+      "id": "S01",
+      "status": "supported",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Fictional edtech assesses own student account processing.",
+      "evidenceIds": [
+        "E-S01-internal"
+      ]
+    },
+    {
+      "id": "N01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Student signup has no visible notice in captured fixture.",
+      "evidenceIds": [
+        "E-N01-web"
+      ]
+    },
+    {
+      "id": "K01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Parent verification process confirmed absent in fictional internal design; exemption assessment recorded as none.",
+      "evidenceIds": [
+        "E-K01-internal"
+      ]
+    },
+    {
+      "id": "K02",
+      "status": "needs_review",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Analytics tag present on learner site; no evidence of targeting children, investigate.",
+      "evidenceIds": [
+        "E-K02-web",
+        "E-K02-internal"
+      ]
+    },
+    {
+      "id": "V01",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Video and analytics processor agreements incomplete.",
+      "evidenceIds": [
+        "E-V01-internal"
+      ]
+    },
+    {
+      "id": "D01",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Retention schedule missing recordings.",
+      "evidenceIds": [
+        "E-D01-internal"
+      ]
+    },
+    {
+      "id": "R01",
+      "status": "supported",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Fictional privacy officer contact published.",
+      "evidenceIds": [
+        "E-R01-web"
+      ]
+    },
+    {
+      "id": "B02",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Incident plan lacks Board escalation.",
+      "evidenceIds": [
+        "E-B02-internal"
+      ]
+    }
+  ]
+}

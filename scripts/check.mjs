@@ -1,0 +1,2 @@
+import {readdirSync} from 'node:fs';import {spawnSync} from 'node:child_process';
+const walk=p=>readdirSync(p,{withFileTypes:true}).flatMap(x=>x.isDirectory()?walk(p+'/'+x.name):[p+'/'+x.name]);const files=['server.mjs',...walk('public'),...walk('api'),...walk('server')].filter(x=>/\.m?js$/.test(x));for(const f of files){const r=spawnSync(process.execPath,['--check',f],{stdio:'inherit'});if(r.status!==0)process.exit(1);}console.log(`${files.length} JavaScript files syntax-checked; public assets ready.`);

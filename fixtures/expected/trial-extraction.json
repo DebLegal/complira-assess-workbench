@@ -1,0 +1,77 @@
+{
+  "mode": "offline-static-snapshot",
+  "sourceHost": "maplestack.example",
+  "forms": [
+    {
+      "index": 1,
+      "target": {
+        "scheme": "https",
+        "host": "maplestack.example"
+      },
+      "method": "post",
+      "fields": [
+        {
+          "index": 1,
+          "type": "email",
+          "required": true,
+          "defaultChecked": false
+        },
+        {
+          "index": 2,
+          "type": "tel",
+          "required": true,
+          "defaultChecked": false
+        },
+        {
+          "index": 3,
+          "type": "checkbox",
+          "required": false,
+          "defaultChecked": true
+        }
+      ]
+    }
+  ],
+  "linkSignals": [
+    {
+      "target": {
+        "scheme": "https",
+        "host": "maplestack.example"
+      },
+      "signals": [
+        "terms"
+      ]
+    },
+    {
+      "target": {
+        "scheme": "https",
+        "host": "maplestack.example"
+      },
+      "signals": [
+        "privacy"
+      ]
+    }
+  ],
+  "scriptHosts": [
+    "metrics.example"
+  ],
+  "candidates": [
+    {
+      "controlId": "C01",
+      "status": "needs_review",
+      "locator": "form[1]",
+      "reason": "HTML checked attribute observed; consent purpose and rendered behaviour require review."
+    },
+    {
+      "controlId": "T01",
+      "status": "needs_review",
+      "locator": "script src host list",
+      "reason": "Script sources observed; execution, personal data and role unknown."
+    }
+  ],
+  "limitations": [
+    "No network fetched; local bytes supplied by caller.",
+    "Static HTML only. No script execution, field values or third-party requests.",
+    "No legal conclusions. Captured links list only host and keyword signals; production evidence needs reviewed page/selector provenance."
+  ],
+  "sanitizedDigest": "0e50b4b45723c913ef15296727bcd63dfa9ede66f397e74bb5f43a39a572d809"
+}

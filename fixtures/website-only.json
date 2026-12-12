@@ -1,0 +1,62 @@
+{
+  "organization": "maplestack-public",
+  "synthetic": true,
+  "mode": "website",
+  "asOf": "2026-12-12",
+  "scope": {},
+  "evidence": [
+    {
+      "id": "E-N01-web",
+      "kind": "web",
+      "locator": "https://maplestack-public.example/privacy#N01",
+      "excerpt": "Trial form has checkbox, no visible notice path on sampled page.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C01-web",
+      "kind": "web",
+      "locator": "https://maplestack-public.example/privacy#C01",
+      "excerpt": "Checked attribute on optional marketing checkbox.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-R01-web",
+      "kind": "web",
+      "locator": "https://maplestack-public.example/privacy#R01",
+      "excerpt": "Published privacy contact candidate detected.",
+      "capturedOn": "2026-12-12"
+    }
+  ],
+  "observations": [
+    {
+      "id": "N01",
+      "status": "needs_review",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Trial form has checkbox, no visible notice path on sampled page.",
+      "evidenceIds": [
+        "E-N01-web"
+      ]
+    },
+    {
+      "id": "C01",
+      "status": "needs_review",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Checked attribute on optional marketing checkbox.",
+      "evidenceIds": [
+        "E-C01-web"
+      ]
+    },
+    {
+      "id": "R01",
+      "status": "needs_review",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Published privacy contact candidate detected.",
+      "evidenceIds": [
+        "E-R01-web"
+      ]
+    }
+  ]
+}

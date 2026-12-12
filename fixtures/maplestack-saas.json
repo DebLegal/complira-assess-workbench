@@ -1,0 +1,446 @@
+{
+  "organization": "maplestack-saas",
+  "synthetic": true,
+  "mode": "business",
+  "asOf": "2026-12-12",
+  "scope": {
+    "fiduciary": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies fiduciary=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "consent": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies consent=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "legacyConsent": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies legacyConsent=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "processorUse": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies processorUse=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "schedule3": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies schedule3=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "accuracyUse": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies accuracyUse=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "childUse": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies childUse=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "guardianUse": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies guardianUse=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "transferUse": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies transferUse=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "sdf": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies sdf=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "id": "E-SCOPE",
+      "kind": "internal",
+      "locator": "Synthetic intake / scope interview",
+      "excerpt": "B2B SaaS: simulated scope decisions, reviewed for scenario testing only.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-S01-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / S01",
+      "excerpt": "Role register: fiduciary for marketing/account data; processor for tenant content; assessed scope is own fiduciary operations.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-S02-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / S02",
+      "excerpt": "Purpose register does not identify basis for product analytics.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-S03-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / S03",
+      "excerpt": "Sales and account data mapped; support exports missing.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N01-web",
+      "kind": "web",
+      "locator": "https://maplestack-saas.example/privacy#N01",
+      "excerpt": "Sample trial form shows consent checkbox but no notice link in captured scope.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N02-web",
+      "kind": "web",
+      "locator": "https://maplestack-saas.example/privacy#N02",
+      "excerpt": "Notice lists name and email; trial form also collects telephone; purpose not mapped.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N02-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / N02",
+      "excerpt": "Notice lists name and email; trial form also collects telephone; purpose not mapped.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N03-web",
+      "kind": "web",
+      "locator": "https://maplestack-saas.example/privacy#N03",
+      "excerpt": "Notice content is mixed into commercial terms.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N05-web",
+      "kind": "web",
+      "locator": "https://maplestack-saas.example/privacy#N05",
+      "excerpt": "Notice lacks Board complaint and withdrawal instructions in sampled text.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C01-web",
+      "kind": "web",
+      "locator": "https://maplestack-saas.example/privacy#C01",
+      "excerpt": "Optional product updates checkbox is preselected in fixture.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C01-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / C01",
+      "excerpt": "Optional product updates checkbox is preselected in fixture.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C04-web",
+      "kind": "web",
+      "locator": "https://maplestack-saas.example/privacy#C04",
+      "excerpt": "Phone is mandatory for trial; necessity rationale missing.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C04-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / C04",
+      "excerpt": "Phone is mandatory for trial; necessity rationale missing.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-R01-web",
+      "kind": "web",
+      "locator": "https://maplestack-saas.example/privacy#R01",
+      "excerpt": "Privacy contact privacy@maplestack.example appears prominently on the fictional privacy page.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-V01-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / V01",
+      "excerpt": "Synthetic vendor register marks analytics provider agreement unsigned.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-V02-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / V02",
+      "excerpt": "Hosting agreement reviewed; analytics safeguards evidence missing.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-D01-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / D01",
+      "excerpt": "Support export deletion has no defined schedule.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-D02-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / D02",
+      "excerpt": "Logging retention recorded at 90 days; review prescribed requirements and applicable exceptions.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-G01-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / G01",
+      "excerpt": "Access role inventory supplied; backup restore evidence not provided.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-G02-web",
+      "kind": "web",
+      "locator": "https://maplestack-saas.example/privacy#G02",
+      "excerpt": "Sample captured collection page and form target use HTTPS; transport observation only.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-B01-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / B01",
+      "excerpt": "Incident plan does not include affected individual notifications.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-B02-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / B02",
+      "excerpt": "Incident plan has no Board notification workflow.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-X01-internal",
+      "kind": "internal",
+      "locator": "Synthetic maplestack-saas evidence pack / X01",
+      "excerpt": "Hosting regions listed; destination restriction review incomplete.",
+      "capturedOn": "2026-12-12"
+    }
+  ],
+  "observations": [
+    {
+      "id": "S01",
+      "status": "supported",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Role register: fiduciary for marketing/account data; processor for tenant content; assessed scope is own fiduciary operations.",
+      "evidenceIds": [
+        "E-S01-internal"
+      ]
+    },
+    {
+      "id": "S02",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Purpose register does not identify basis for product analytics.",
+      "evidenceIds": [
+        "E-S02-internal"
+      ]
+    },
+    {
+      "id": "S03",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Sales and account data mapped; support exports missing.",
+      "evidenceIds": [
+        "E-S03-internal"
+      ]
+    },
+    {
+      "id": "N01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Sample trial form shows consent checkbox but no notice link in captured scope.",
+      "evidenceIds": [
+        "E-N01-web"
+      ]
+    },
+    {
+      "id": "N02",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Notice lists name and email; trial form also collects telephone; purpose not mapped.",
+      "evidenceIds": [
+        "E-N02-web",
+        "E-N02-internal"
+      ]
+    },
+    {
+      "id": "N03",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Notice content is mixed into commercial terms.",
+      "evidenceIds": [
+        "E-N03-web"
+      ]
+    },
+    {
+      "id": "N05",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Notice lacks Board complaint and withdrawal instructions in sampled text.",
+      "evidenceIds": [
+        "E-N05-web"
+      ]
+    },
+    {
+      "id": "C01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Optional product updates checkbox is preselected in fixture.",
+      "evidenceIds": [
+        "E-C01-web",
+        "E-C01-internal"
+      ]
+    },
+    {
+      "id": "C04",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Phone is mandatory for trial; necessity rationale missing.",
+      "evidenceIds": [
+        "E-C04-web",
+        "E-C04-internal"
+      ]
+    },
+    {
+      "id": "R01",
+      "status": "supported",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Privacy contact privacy@maplestack.example appears prominently on the fictional privacy page.",
+      "evidenceIds": [
+        "E-R01-web"
+      ]
+    },
+    {
+      "id": "V01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Synthetic vendor register marks analytics provider agreement unsigned.",
+      "evidenceIds": [
+        "E-V01-internal"
+      ]
+    },
+    {
+      "id": "V02",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Hosting agreement reviewed; analytics safeguards evidence missing.",
+      "evidenceIds": [
+        "E-V02-internal"
+      ]
+    },
+    {
+      "id": "D01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Support export deletion has no defined schedule.",
+      "evidenceIds": [
+        "E-D01-internal"
+      ]
+    },
+    {
+      "id": "D02",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Logging retention recorded at 90 days; review prescribed requirements and applicable exceptions.",
+      "evidenceIds": [
+        "E-D02-internal"
+      ]
+    },
+    {
+      "id": "G01",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Access role inventory supplied; backup restore evidence not provided.",
+      "evidenceIds": [
+        "E-G01-internal"
+      ]
+    },
+    {
+      "id": "G02",
+      "status": "supported",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Sample captured collection page and form target use HTTPS; transport observation only.",
+      "evidenceIds": [
+        "E-G02-web"
+      ]
+    },
+    {
+      "id": "B01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Incident plan does not include affected individual notifications.",
+      "evidenceIds": [
+        "E-B01-internal"
+      ]
+    },
+    {
+      "id": "B02",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Incident plan has no Board notification workflow.",
+      "evidenceIds": [
+        "E-B02-internal"
+      ]
+    },
+    {
+      "id": "X01",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Hosting regions listed; destination restriction review incomplete.",
+      "evidenceIds": [
+        "E-X01-internal"
+      ]
+    }
+  ]
+}

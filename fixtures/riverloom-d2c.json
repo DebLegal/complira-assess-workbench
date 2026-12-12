@@ -1,0 +1,318 @@
+{
+  "organization": "riverloom-d2c",
+  "synthetic": true,
+  "mode": "business",
+  "asOf": "2026-12-12",
+  "scope": {
+    "fiduciary": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies fiduciary=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "consent": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies consent=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "legacyConsent": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies legacyConsent=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "processorUse": {
+      "value": "yes",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies processorUse=yes.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "schedule3": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies schedule3=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "accuracyUse": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies accuracyUse=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "childUse": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies childUse=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "guardianUse": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies guardianUse=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "transferUse": {
+      "value": "unknown",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies transferUse=unknown.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    },
+    "sdf": {
+      "value": "no",
+      "reviewed": true,
+      "reason": "Synthetic profile specifies sdf=no.",
+      "evidenceIds": [
+        "E-SCOPE"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "id": "E-SCOPE",
+      "kind": "internal",
+      "locator": "Synthetic intake / scope interview",
+      "excerpt": "D2C commerce: simulated scope decisions, reviewed for scenario testing only.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-S01-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / S01",
+      "excerpt": "Own customer checkout and marketing operations are within fictional India scope.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N01-web",
+      "kind": "web",
+      "locator": "https://riverloom-d2c.example/privacy#N01",
+      "excerpt": "Checkout has notice link but promotional signup has none.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N02-web",
+      "kind": "web",
+      "locator": "https://riverloom-d2c.example/privacy#N02",
+      "excerpt": "Checkout collects address and phone; generic notice only mentions email.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-N02-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / N02",
+      "excerpt": "Checkout collects address and phone; generic notice only mentions email.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C01-web",
+      "kind": "web",
+      "locator": "https://riverloom-d2c.example/privacy#C01",
+      "excerpt": "Marketing checkbox is selected by default.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C01-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / C01",
+      "excerpt": "Marketing checkbox is selected by default.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C04-web",
+      "kind": "web",
+      "locator": "https://riverloom-d2c.example/privacy#C04",
+      "excerpt": "Required birthday field for ordinary shipping not justified.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-C04-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / C04",
+      "excerpt": "Required birthday field for ordinary shipping not justified.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-T01-web",
+      "kind": "web",
+      "locator": "https://riverloom-d2c.example/privacy#T01",
+      "excerpt": "Advertising script observed; actual processing and grounds not established.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-T01-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / T01",
+      "excerpt": "Advertising script observed; actual processing and grounds not established.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-R01-web",
+      "kind": "web",
+      "locator": "https://riverloom-d2c.example/privacy#R01",
+      "excerpt": "Sample privacy page contains generic customer service only; reviewer could not identify privacy contact.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-V01-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / V01",
+      "excerpt": "Courier agreement provided; messaging vendor agreement pending.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-D01-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / D01",
+      "excerpt": "Deletion workflow for abandoned carts absent in reviewed fictional SOP.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-G01-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / G01",
+      "excerpt": "Internal technical controls not reviewed.",
+      "capturedOn": "2026-12-12"
+    },
+    {
+      "id": "E-B02-internal",
+      "kind": "internal",
+      "locator": "Synthetic riverloom-d2c evidence pack / B02",
+      "excerpt": "Fictional incident SOP lacks Board escalation.",
+      "capturedOn": "2026-12-12"
+    }
+  ],
+  "observations": [
+    {
+      "id": "S01",
+      "status": "supported",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Own customer checkout and marketing operations are within fictional India scope.",
+      "evidenceIds": [
+        "E-S01-internal"
+      ]
+    },
+    {
+      "id": "N01",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Checkout has notice link but promotional signup has none.",
+      "evidenceIds": [
+        "E-N01-web"
+      ]
+    },
+    {
+      "id": "N02",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Checkout collects address and phone; generic notice only mentions email.",
+      "evidenceIds": [
+        "E-N02-web",
+        "E-N02-internal"
+      ]
+    },
+    {
+      "id": "C01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Marketing checkbox is selected by default.",
+      "evidenceIds": [
+        "E-C01-web",
+        "E-C01-internal"
+      ]
+    },
+    {
+      "id": "C04",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Required birthday field for ordinary shipping not justified.",
+      "evidenceIds": [
+        "E-C04-web",
+        "E-C04-internal"
+      ]
+    },
+    {
+      "id": "T01",
+      "status": "needs_review",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Advertising script observed; actual processing and grounds not established.",
+      "evidenceIds": [
+        "E-T01-web",
+        "E-T01-internal"
+      ]
+    },
+    {
+      "id": "R01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Sample privacy page contains generic customer service only; reviewer could not identify privacy contact.",
+      "evidenceIds": [
+        "E-R01-web"
+      ]
+    },
+    {
+      "id": "V01",
+      "status": "partial",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Courier agreement provided; messaging vendor agreement pending.",
+      "evidenceIds": [
+        "E-V01-internal"
+      ]
+    },
+    {
+      "id": "D01",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Deletion workflow for abandoned carts absent in reviewed fictional SOP.",
+      "evidenceIds": [
+        "E-D01-internal"
+      ]
+    },
+    {
+      "id": "G01",
+      "status": "unknown",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Internal technical controls not reviewed.",
+      "evidenceIds": [
+        "E-G01-internal"
+      ]
+    },
+    {
+      "id": "B02",
+      "status": "gap",
+      "reviewed": true,
+      "reviewer": "Synthetic reviewer",
+      "reason": "Fictional incident SOP lacks Board escalation.",
+      "evidenceIds": [
+        "E-B02-internal"
+      ]
+    }
+  ]
+}
